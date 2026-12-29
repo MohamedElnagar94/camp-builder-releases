@@ -7,9 +7,9 @@
 
 **برنامج لتصميم مخيمات الحجاج بالأبعاد الثلاثية، واختبارها قبل أن تُبنى**
 
-[![الإصدار](https://img.shields.io/github/v/release/MohamedElnagar94/camp-builder-releases?label=%D8%A7%D9%84%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1&color=1d2a57)](https://github.com/MohamedElnagar94/camp-builder-releases/releases/latest)
-[![التنزيلات](https://img.shields.io/github/downloads/MohamedElnagar94/camp-builder-releases/total?label=%D8%A7%D9%84%D8%AA%D9%86%D8%B2%D9%8A%D9%84%D8%A7%D8%AA&color=f0a63a)](https://github.com/MohamedElnagar94/camp-builder-releases/releases/latest)
-![ويندوز](https://img.shields.io/badge/Windows-10%20%7C%2011-1d2a57?logo=windows&logoColor=white)
+[![Version](https://img.shields.io/github/v/release/MohamedElnagar94/camp-builder-releases?label=Version&color=1d2a57)](https://github.com/MohamedElnagar94/camp-builder-releases/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/MohamedElnagar94/camp-builder-releases/total?label=Downloads&color=f0a63a)](https://github.com/MohamedElnagar94/camp-builder-releases/releases/latest)
+![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-1d2a57?logo=windows&logoColor=white)
 
 ### [⬇️ تنزيل أحدث إصدار لنظام ويندوز](https://github.com/MohamedElnagar94/camp-builder-releases/releases/latest)
 
@@ -76,7 +76,8 @@
 - يعمل البرنامج دون اتصال بالإنترنت، ولا يحتاج إليه إلا للبحث عن التحديثات.
 - المساعد الذكي متوقف حتى تشغّله بنفسك. عند ربطه، يطّلع برنامج الذكاء الاصطناعي على المشروع المفتوح.
 
-> [!IMPORTANT]
+> ⚠️ **تنبيه مهم**
+>
 > نتائج الفحص والمحاكاة تقديرية لأغراض التخطيط والمقارنة، ولا تغني عن مراجعة المهندس المختص ولا عن اشتراطات الجهات الرسمية.
 
 ## عن هذا المستودع
