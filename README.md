@@ -27,7 +27,7 @@ Camp Builder helps Hajj companies, engineers and supervisors plan a whole camp o
 
 | | |
 |---|---|
-| 🏕️ **Camps and sites** | Draw a camp in any shape, and join several into one site with a fence, gates and roads. |
+| 🏕️ **Camps and sites** | Draw a camp in any shape, set the height of its base, and join several into one site with a fence, gates and roads. |
 | 📐 **Ready templates** | Furnished camps, an enclosed kitchen, enclosed washrooms, and a complete site to start from. |
 | 🛏️ **More than 100 items** | Numbered beds, ACs, safety equipment, tables with as many chairs as you choose, trees and flower beds. |
 | ✅ **Automatic checks** | Exits, walking distances, aisle widths, cooling and power, each with a warning that shows the place. |
@@ -71,7 +71,8 @@ The program looks for new versions by itself. When there is one, a button appear
 
 - Projects are saved on your computer and are not uploaded to any server.
 - A project file can be protected with a password.
-- The program works offline. It needs the internet only to look for updates.
+- The program works offline. It needs the internet only to look for updates, and to send feedback when you choose to.
+- When you send feedback, the window shows everything before it goes, and the project itself is never part of it.
 - The AI assistant is off until you turn it on. Once connected, the AI program can see the open project.
 
 > [!IMPORTANT]
@@ -79,6 +80,8 @@ The program looks for new versions by itself. When there is one, a button appear
 
 ## About this repository
 
-This repository holds the installers and updates only, not the source code. To report a problem or suggest a feature, [open an issue](https://github.com/MohamedElnagar94/camp-builder-releases/issues/new).
+This repository holds the installers and updates only, not the source code. 
+
+To report a problem or suggest a feature, choose **File → Send feedback** in the program. No GitHub account is needed.
 
 **Developer:** Mohamed Elnagar
