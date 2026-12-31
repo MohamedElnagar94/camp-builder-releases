@@ -28,15 +28,40 @@ Camp Builder helps Hajj companies, engineers and supervisors plan a whole camp o
 | | |
 |---|---|
 | 🏕️ **Camps and sites** | Draw a camp in any shape, set the height of its base, and join several into one site with a fence, gates and roads. |
+| 🗺️ **Client plans** | Open a DWG, DXF or PDF file. The program recognises the tents, doors, beds and walls, and turns them into camps after you check them. |
+| ⛺ **Standard Mina tents** | Types T0 to T7 ready with their beds, partitions and doors, added as a touching row. The bed counts of T2 and T3 are estimates. |
 | 📐 **Ready templates** | Furnished camps, an enclosed kitchen, enclosed washrooms, and a complete site to start from. |
-| 🛏️ **More than 100 items** | Numbered beds, ACs, safety equipment, tables with as many chairs as you choose, trees and flower beds. |
+| 🛏️ **More than 130 items** | Numbered beds, ACs, safety equipment, tables with as many chairs as you choose, trees and flower beds. |
+| 🔢 **Housing plan** | A number and a kind for each tent, tents and beds numbered in walking order, a coloured plan, tables, and a sheet for each bed layout. |
+| 🖋️ **Approval sheet** | One A3 page with the site plan, its details, numbers computed from the design and places to sign. It is a sheet to submit, not an approval. |
 | ✅ **Automatic checks** | Exits, walking distances, aisle widths, cooling and power, each with a warning that shows the place. |
+| 🧪 **Test lab** | Compare two designs, ask for bed layouts, and see which door or aisle hurts the way out most when it is closed. |
 | 🌡️ **Weather simulation** | Heat inside the tents, wind between them, and where rainwater runs on the site. |
 | 📄 **Professional export** | PDF reports, Excel tables, DXF drawings for CAD, GLB models and high-resolution pictures. |
 | 🤖 **AI assistant** | Connect Claude on your computer and ask for designs and changes in words while you watch. |
 | 🌐 **Two languages** | The whole program in Arabic and English. |
 
+## Start in three steps
+
+1. **Begin with something ready:** a template from Templates, the standard Mina tents from Site, or the client's own plan.
+2. **Change and check:** move things around, follow the warnings in Analysis, and run the weather simulation from Environment.
+3. **Hand it over:** print the housing plan, the approval sheet and the report, or export tables, drawings and models.
+
+## Files
+
+| Opens | Produces |
+|---|---|
+| DWG, DXF and PDF plans, GLB models of items, and `.campb` projects | PDF reports, Excel and CSV tables, DXF drawings, 3D models and pictures |
+
 ## A look inside
+
+| Standard Mina tents | Approval sheet |
+| :---: | :---: |
+| ![Standard Mina tents](images/en-tents.png) | ![Approval sheet](images/en-approval.png) |
+
+| Housing plan | Bed layout sheet |
+| :---: | :---: |
+| ![Housing plan](images/en-housing.png) | ![Bed layout sheet](images/en-beds.png) |
 
 | Inside a camp | Gardens and trees |
 | :---: | :---: |
@@ -65,7 +90,7 @@ Camp Builder helps Hajj companies, engineers and supervisors plan a whole camp o
 
 ## Updates
 
-The program looks for new versions by itself. When there is one, a button appears in the top bar: click it to download, and again to install. Your projects stay as they are.
+The program looks for new versions by itself. When there is one, a button appears in the top bar. Click it to see what changed (from version 0.3.0 on), then download and install. The changes of every version are on the [releases page](https://github.com/MohamedElnagar94/camp-builder-releases/releases). Your projects stay as they are.
 
 ## Your projects are private
 
