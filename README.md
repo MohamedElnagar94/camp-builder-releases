@@ -44,7 +44,7 @@ Camp Builder helps Hajj companies, engineers and supervisors plan a whole camp o
 ## Start in three steps
 
 1. **Begin with something ready:** a template from Templates, the standard Mina tents from Site, or the client's own plan.
-2. **Change and check:** move things around, follow the warnings in Analysis, and run the weather simulation from Environment.
+2. **Change and check:** move things around, follow the warnings in Analysis, and run the weather simulation from its own tab there.
 3. **Hand it over:** print the housing plan, the approval sheet and the report, or export tables, drawings and models.
 
 ## Files
